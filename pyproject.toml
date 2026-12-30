@@ -1,0 +1,16 @@
+[project]
+name = "ml-alzahaimerpredictionclassification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "catboost>=1.2.10",
+    "flaml>=2.8.0",
+    "h2o>=3.48.0.1",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "setuptools>=84.2.1",
+    "tpot>=1.1.0",
+]
